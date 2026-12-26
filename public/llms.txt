@@ -11,11 +11,13 @@ Contact is by email or Instagram. There is no LinkedIn account and no booking li
 
 ## Projects
 
-- [Mind Bridge](https://mind-bridge-omega.vercel.app): his capstone, a student wellness platform for the University of San Agustin (React, Firebase)
-- [ACUA](https://acua-three.vercel.app): a storefront for handmade accessories with GCash and bank-transfer checkout and a custom commission flow (React, Supabase)
-- [Gabay](https://gabay-site-plum.vercel.app): a free, open-source Windows app that folds the taskbar into an iPhone-style notch (Electron, React, TypeScript)
+- [Mind Bridge](https://mind-bridge-omega.vercel.app): his capstone, defended in November 2026, a student wellness platform for the University of San Agustin (React, Firebase)
+- [ACUA](https://acuaph.com): an online catalog for a handmade accessories brand with an admin dashboard and an AI concierge (React, Supabase)
+- [Gabay](https://gabay-desktop.vercel.app): a free, open-source Windows app that folds the taskbar into an iPhone-style notch (Electron, React, TypeScript)
 - [Kape Lokal](https://kape-lokal.vercel.app): a local cafe finder for Iloilo City (Next.js, Supabase, MapLibre)
 - [UTM Esports](https://utm-esports.vercel.app): the website for the UTM Esports team, in development; his first project with Cascade Development Group, where he is listed on https://cdgsolutions.dev/team (Next.js, React)
+- [GovPath](https://govpath-tau.vercel.app): an independent guide to Iloilo City government services, a team Black Bulls prototype for Code 99: CSS Hackathon 2027 (React, Express)
+- [Shinji OS](https://shinji-os.vercel.app): his personal command console, shown as a demo with no personal data (Next.js)
 - [Nuwave Specialty Coffee](https://nuwave-blond.vercel.app): a table-QR menu and website for a coffee shop in Jaro, Iloilo City
 
 ## Links

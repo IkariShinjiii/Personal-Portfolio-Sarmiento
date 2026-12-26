@@ -7,8 +7,8 @@ import { Label } from "@/components/ui/label";
 import { cn } from "@/lib/utils";
 import { projects } from "@/content";
 
-// The scroll-driven orbit needs room and motion; tablets, phones and reduced-motion visitors get the plain grid.
-const ORBIT_QUERY = "(min-width: 1024px) and (prefers-reduced-motion: no-preference)";
+// The scroll-driven orbit needs room and motion; small laptops, tablets, phones and reduced-motion visitors get the plain grid.
+const ORBIT_QUERY = "(min-width: 1280px) and (prefers-reduced-motion: no-preference)";
 const subscribe = (cb: () => void) => {
   const mq = window.matchMedia(ORBIT_QUERY);
   mq.addEventListener("change", cb);

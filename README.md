@@ -16,12 +16,14 @@ A single-page portfolio for a Full Stacked Developer open to freelance work, bui
 
 ## Featured projects
 Shown in the Projects section (order and copy in `src/content.ts`):
-1. Mind Bridge - capstone
-2. ACUA website - storefront
+1. Mind Bridge - capstone, defended November 2026
+2. ACUA website - online catalog
 3. Gabay - desktop app
 4. Kape Lokal - web app
 5. UTM Esports website - team project with Cascade Development Group (CDG), in development
-6. Anime Pet Simulator - side hobby, live on Roblox (a View link is added once the game URL is set in `content.ts`)
+6. GovPath - hackathon team project (Black Bulls), prototype
+7. Shinji OS - personal tool, links to a demo
+8. Anime Pet Simulator - side hobby, live on Roblox (a View link is added once the game URL is set in `content.ts`)
 
 Each card uses a screenshot in `public/projects/`.
 
