@@ -180,7 +180,7 @@ export const projects = [
     summary: "A hobby project: a 2D pixel-art drag racing game for Roblox. Launch on the green light, time your shifts, beat rivals and bosses, then tune your cars with new parts in the garage. In development, not released yet.",
     tags: ["Roblox Studio", "Luau", "In development"],
     href: "",
-    tone: "from-orange-600 to-zinc-950",
+    tone: "from-orange-700 to-zinc-950",
     image: "/projects/pixel-drag.jpg",
     imageAlt: "Pixel Drag main menu: a grey pixel-art SUV in a garage under the Pixel Drag logo, with Race, Garage, Dealership, Crates and AFK Drive buttons.",
     imagePosition: "center top",
