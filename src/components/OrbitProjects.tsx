@@ -78,7 +78,7 @@ export function OrbitProjects({ items }: { items: OrbitItem[] }) {
     };
 
     const render = (progress: number) => {
-      const cols = Math.min(3, n);
+      const cols = n > 6 ? 4 : Math.min(3, n); // more than two rows would not fit the stage
       const rows = Math.ceil(n / cols);
       const maxW = Math.min(GRID_MAX_W, Math.max(vw - 96, 200));
       const maxH = (vh * GRID_FILL - rows * CAPTION_H - (rows - 1) * GRID_GAP) / rows;
