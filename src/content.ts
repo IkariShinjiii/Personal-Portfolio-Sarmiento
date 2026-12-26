@@ -10,7 +10,7 @@ export const person = {
 export const about = [
   { title: "Education", text: "BS Information Technology, 3rd year, at the University of San Agustin, Iloilo (USA)." },
   { title: "Building", text: "Mind Bridge, my capstone, defended in November 2026. ACUA, an online catalog for handmade accessories. Gabay, a free Windows notch app, now open source. Kape Lokal, a cafe map of Iloilo. Ñuwave, a QR menu for a coffee shop. UTM Esports, a team website I am building with Cascade Development Group. GovPath, a hackathon guide to Iloilo City services. Shinji OS, my personal console." },
-  { title: "Side hobby", text: "For fun I make Roblox games in Roblox Studio, like Anime Pet Simulator, which is live on Roblox. It is a hobby outside my client and school work." },
+  { title: "Side hobby", text: "For fun I make Roblox games in Roblox Studio. Right now that is Pixel Drag, a pixel-art drag racing game. It is a hobby outside my client and school work." },
 ];
 
 // Newest first. Logos are optional: leave `logo` empty to show the school's initials.
@@ -52,7 +52,7 @@ export const mindset = {
   stack: [
     { label: "Mind Bridge", image: "/projects/mind-bridge.jpg", position: "left top" },
     { label: "ACUA", image: "/projects/acua.jpg", position: "center top" },
-    { label: "Anime Pet Simulator", image: "/projects/anime-pet-simulator.jpg", position: "center" },
+    { label: "Pixel Drag", image: "/projects/pixel-drag.jpg", position: "78% top" },
     { label: "Gabay", image: "/projects/gabay.jpg", position: "center" },
   ],
 };
@@ -176,14 +176,14 @@ export const projects = [
   {
     n: "08",
     category: "Side hobby",
-    title: "Anime Pet Simulator",
-    summary: "A hobby project: a Pet Simulator-style Roblox game built around anime characters and pets. Live on Roblox.",
-    tags: ["Roblox Studio", "Luau", "Live on Roblox"],
+    title: "Pixel Drag",
+    summary: "A hobby project: a 2D pixel-art drag racing game for Roblox. Launch on the green light, time your shifts, beat rivals and bosses, then tune your cars with new parts in the garage. In development, not released yet.",
+    tags: ["Roblox Studio", "Luau", "In development"],
     href: "",
-    tone: "from-rose-700 to-fuchsia-900",
-    image: "/projects/anime-pet-simulator.jpg",
-    imageAlt: "Anime Pet Simulator key art: chibi anime characters and cats in front of a red torii gate under cherry blossoms.",
-    imagePosition: "center",
+    tone: "from-orange-700 to-zinc-950",
+    image: "/projects/pixel-drag.jpg",
+    imageAlt: "Pixel Drag main menu: a grey pixel-art SUV in a garage under the Pixel Drag logo, with Race, Garage, Dealership, Crates and AFK Drive buttons.",
+    imagePosition: "center top",
   },
 ];
 
